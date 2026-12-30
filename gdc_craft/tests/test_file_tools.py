@@ -1,4 +1,4 @@
-from gdctb_craft.io.file_tools import read_file
+from gdc_craft.io.file_tools import read_file
 
 
 def test_read_file():

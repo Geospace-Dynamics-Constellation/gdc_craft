@@ -22,9 +22,9 @@ __all__ = [
 
 class craftWarning(Warning):
     """
-    The base warning class from which all GDCTB CRAFT warnings should inherit.
+    The base warning class from which all GDC CRAFT warnings should inherit.
 
-    Any warning inheriting from this class is handled by the GDCTB CRAFT
+    Any warning inheriting from this class is handled by the GDC CRAFT
     logger. This warning should not be issued in normal code. Use
     "craftUserWarning" instead or a specific sub-class.
     """
@@ -32,7 +32,7 @@ class craftWarning(Warning):
 
 class craftUserWarning(UserWarning, craftWarning):
     """
-    The primary warning class for GDCTB CRAFT.
+    The primary warning class for GDC CRAFT.
 
     Use this if you do not need a specific type of warning.
     """

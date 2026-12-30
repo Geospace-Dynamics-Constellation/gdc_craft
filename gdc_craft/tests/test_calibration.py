@@ -1,6 +1,6 @@
 import pytest
 
-import gdctb_craft.calibration as calib
+import gdc_craft.calibration as calib
 
 
 def test_calibrate_file():

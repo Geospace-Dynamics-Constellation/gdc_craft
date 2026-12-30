@@ -13,7 +13,7 @@ import swxsoc
 from swxsoc import print_config
 
 # Force the mission environment variable and reconfigure regardless of import order
-os.environ["SWXSOC_MISSION"] = "gdctb"
+os.environ["SWXSOC_MISSION"] = "gdc"
 swxsoc.reconfigure()
 
 # Load user configuration
@@ -28,7 +28,7 @@ _package_directory = Path(__file__).parent
 _data_directory = _package_directory / "data"
 _test_files_directory = _package_directory / "data" / "test"
 
-log.debug(f"gdctb_craft version: {__version__}")
+log.debug(f"gdc_craft version: {__version__}")
 
-MISSION_NAME = "GDCTB"
+MISSION_NAME = "GDC"
 INSTRUMENT_NAME = "craft"

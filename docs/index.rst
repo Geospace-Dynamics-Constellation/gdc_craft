@@ -1,7 +1,7 @@
 Documentation
 -------------
 
-This is the documentation for GDCTB craft.
+This is the documentation for GDC craft.
 
 .. toctree::
    :maxdepth: 2

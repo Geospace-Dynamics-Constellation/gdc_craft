@@ -4,6 +4,6 @@
 API Reference
 *************
 
-.. automodapi:: gdctb_craft
-.. automodapi:: gdctb_craft.calibration.calibration
-.. automodapi:: gdctb_craft.io.file_tools
+.. automodapi:: gdc_craft
+.. automodapi:: gdc_craft.calibration.calibration
+.. automodapi:: gdc_craft.io.file_tools

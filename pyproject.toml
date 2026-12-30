@@ -5,8 +5,8 @@ requires = ["setuptools>=77.0.0",
 build-backend = 'setuptools.build_meta'
 
 [project]
-name = "gdctb_craft"
-description = "A Python package to process and analyze data from the GDCTB craft instrument."
+name = "gdc_craft"
+description = "A Python package to process and analyze data from the GDC craft instrument."
 readme = "README.rst"
 dynamic = ["version"]
 authors = [{name = "Andrew Robbertz", email="andrew.l.robbertz@nasa.gov"}]
@@ -32,7 +32,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-  "gdctb_craft[docs,test,style]"
+  "gdc_craft[docs,test,style]"
 ]
 
 docs = [
@@ -51,17 +51,17 @@ test = [
 style = ['ruff']
 
 [tool.setuptools.package-data]
-"gdctb_craft.data" = ["**"]
+"gdc_craft.data" = ["**"]
 
 [tool.setuptools.packages.find]
-include = ["gdctb_craft**"]
+include = ["gdc_craft**"]
 
 [tool.setuptools_scm]
-write_to = "gdctb_craft/_version.py"
+write_to = "gdc_craft/_version.py"
 
 [tool.pytest.ini_options]
 testpaths = [
-   "gdctb_craft/tests",
+   "gdc_craft/tests",
    "docs"
 ]
 doctest_plus = "enabled"
@@ -70,19 +70,19 @@ addopts = "--doctest-rst"
 
 [tool.coverage.run]
 omit = [
-  'gdctb_craft/__init*',
-  'gdctb_craft/conftest.py',
-  'gdctb_craft/*setup_package*',
-  'gdctb_craft/tests/*',
-  'gdctb_craft/*/tests/*',
-  'gdctb_craft/extern/*',
-  'gdctb_craft/version*',
-  '*/gdctb_craft/__init*',
-  '*/gdctb_craft/conftest.py',
-  '*/gdctb_craft/*setup_package*',
-  '*/gdctb_craft/tests/*',
-  '*/gdctb_craft/*/tests/*',
-  '*/gdctb_craft/extern/*',
-  '*/gdctb_craft/version*',
+  'gdc_craft/__init*',
+  'gdc_craft/conftest.py',
+  'gdc_craft/*setup_package*',
+  'gdc_craft/tests/*',
+  'gdc_craft/*/tests/*',
+  'gdc_craft/extern/*',
+  'gdc_craft/version*',
+  '*/gdc_craft/__init*',
+  '*/gdc_craft/conftest.py',
+  '*/gdc_craft/*setup_package*',
+  '*/gdc_craft/tests/*',
+  '*/gdc_craft/*/tests/*',
+  '*/gdc_craft/extern/*',
+  '*/gdc_craft/version*',
 ]
 
